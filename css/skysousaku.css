@@ -9,7 +9,7 @@ html {
   font-size: 14px;
 }
 /* ZenGothicNew */
-.zen-kaku-gothic-new-regular {
+body {
   font-family: "Zen Kaku Gothic New", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -79,7 +79,7 @@ body {
       max-width: 160px;
       height: 80px;
       background-color: #fff;
-      color: rgb(54 105 88 / alpha);
+      color: rgb(54 105 88);
       border: 3px solid rgb(54, 105, 88);
       border-radius: 20px;
       display: flex;
