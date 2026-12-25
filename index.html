@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="ja">
   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+JP+N&family=Yusei+Magic&family=Zen+Kaku+Gothic+New&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/skysousaku.css" />
     <meta charset="UTF-8" />
@@ -9,13 +16,6 @@
     <meta name="robots" content="noindex nofollow noarchive" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="all-search-engines" content="noindex, nofollow" />
-    <!-- ZenGothicNew -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap"
-      rel="stylesheet"
-    />
     <!-- ogpタグ -->
     <meta property="og:title" content="お空創作置き場" />
     <meta property="og:type" content="website" />
@@ -34,11 +34,31 @@
     />
     <link rel="icon" href="image/noroi.png" type="image/x-icon" />
     <title>自創作置き場</title>
-    <script type="module" src="scripts/script.js"></script>
   </head>
   <body>
-    <div id="header"></div>
+    <div class="pc">
+      <div class="body">
+        <div id="header"></div>
+        <!--  -->
 
-    <div id="footer"></div>
+        <div class="wrap">
+          <div class="nav-grid">
+            <div class="nav-content"><a href="char.html">キャラ資料</a></div>
+            <div class="nav-content">
+              <a href="gallery.html">作品置き場</a>
+            </div>
+            <div class="nav-content">
+              <a href="kousatsu.html">考察・解釈</a>
+            </div>
+            <div class="nav-content"><a href="story.html">ストーリー</a></div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div id="footer"></div>
+      </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
   </body>
 </html>
